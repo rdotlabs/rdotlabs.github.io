@@ -1,0 +1,8 @@
+﻿Renda do mês;;;;0,00
+Total gasto;;;;=SOMA(E6:E500)
+Quanto sobra;;;;=E1-E2
+
+Data;Descrição;Categoria;Forma de pagamento;Valor
+02/01;Mercado;Mercado;Cartão de crédito;0,00
+03/01;Aplicativo de transporte;Transporte;Pix;0,00
+05/01;Farmácia;Saúde;Débito;0,00
